@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.kgc.boot.vue.mapper.StudentMapper">
+
+    <resultMap id="BaseResultMap" type="cn.kgc.boot.vue.entity.Student">
+        <id property="id" column="id" jdbcType="INTEGER"/>
+        <result property="stuNo" column="stu_no" jdbcType="VARCHAR"/>
+        <result property="stuName" column="stu_name" jdbcType="VARCHAR"/>
+        <result property="sex" column="sex" jdbcType="VARCHAR"/>
+        <result property="age" column="age" jdbcType="INTEGER"/>
+        <result property="clazz" column="clazz" jdbcType="VARCHAR"/>
+        <result property="tel" column="tel" jdbcType="VARCHAR"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,stu_no,stu_name,
+        sex,age,clazz,
+        tel
+    </sql>
+</mapper>
